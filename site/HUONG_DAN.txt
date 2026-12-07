@@ -1,0 +1,8 @@
+HƯỚNG DẪN / GUIDE
+1. Mở index.html bằng trình duyệt để xem (chạy được trực tiếp, không cần server).
+2. Thay thông tin liên hệ: mở js/data.js, sửa phần SITE.contact (để trống = hiển thị "Đang cập nhật").
+3. Thay ảnh thật: lưu ảnh sản phẩm vào images/products/ với tên <id>.jpg
+   (ví dụ an-nhien-mang-cau.jpg). Tỉ lệ khuyến nghị 4:3, ~1200x900px.
+   Nếu chưa có file .jpg, trang dùng ảnh minh họa .svg cùng tên.
+4. Thêm/sửa sản phẩm: sửa mảng PRODUCTS trong js/data.js. Thêm danh mục: sửa CATEGORIES.
+5. Đưa lên mạng: tải cả thư mục lên hosting bất kỳ (Netlify, GitHub Pages, hosting Việt Nam...).

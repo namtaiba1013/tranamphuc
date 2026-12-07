@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nam Phúc – trà, bột, viên ngậm, gia vị và cà phê từ nguyên liệu tự nhiên.">
+<title>Cơ sở sản xuất trà Nam Phúc</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Lora:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <b data-site></b>
+  <nav><a href="#sanpham" data-t="nav1"></a><a href="#lienhe" data-t="nav2"></a>
+  <button class="lang" id="lang" type="button" aria-label="Language / Ngôn ngữ"></button></nav>
+</div></header>
+<main>
+  <div class="hero"><div class="wrap">
+    <img src="images/logo.png" alt="Logo Nam Phúc" width="260" height="254">
+    <div><h1 data-site></h1><p data-t="lead"></p><a class="btn" href="#sanpham" data-t="cta"></a></div>
+  </div></div>
+  <section id="sanpham"><div class="wrap">
+    <h2 data-t="h2"></h2>
+    <div id="filters" class="filters"></div>
+    <div id="products" class="grid"></div>
+  </div></section>
+  <section class="contact" id="lienhe"><div class="wrap">
+    <h2 data-t="h3"></h2><p class="sub" data-t="csub"></p><dl id="contact-list"></dl>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> <span data-site></span></div></footer>
+<dialog id="detail" aria-label="Chi tiết sản phẩm / Product details">
+  <div id="detail-body" class="detail-grid"></div>
+  <button id="detail-close" class="btn close" type="button"></button>
+</dialog>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
